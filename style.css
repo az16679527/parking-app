@@ -22,3 +22,17 @@
 .theme-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.theme-grid button{display:flex;align-items:center;gap:8px;text-align:left;margin:0}.theme-grid button[aria-pressed=true]{outline:2px solid var(--accent);outline-offset:1px;font-weight:bold}.theme-dot{width:18px;height:18px;border-radius:50%;border:1px solid #888;flex:none}
 /* V0.5.1: consistent brand loading indicator */
 #boot{width:100px;background:#dce9e6}#boot::before{background:#146c62;animation-duration:1s}
+
+/* V0.5.2 — cream blue, independent of brand splash */
+.core-action svg{display:none}
+:root[data-theme="cream-blue"]{--bg:#68BCE8;--panel:#A6D8F2;--ink:#18394D;--muted:#344653;--accent:#174C70;--line:#477F9F;--primary-text:#FFFFFF;--field:#D4EDFA;--core:#174C70;--core-text:#FFFFFF;--danger:#8B1717}
+:root[data-theme="cream-blue"] :is(input,select,textarea){background:var(--field)}
+:root[data-theme="cream-blue"] nav .on{background:var(--field)}
+:root[data-theme="cream-blue"] .parking-card .status{display:table;margin:8px auto 16px;padding:6px 12px;border-radius:999px;background:var(--field);color:var(--ink)}
+:root[data-theme="cream-blue"] button.core-action{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;min-height:88px;background:var(--core);color:var(--core-text);font-size:20px;font-weight:700}
+:root[data-theme="cream-blue"] .core-action svg{display:block;width:28px;height:28px;flex:none}
+:root[data-theme="cream-blue"] .parking-card button:not(.primary){width:100%;background:transparent}
+:root[data-theme="cream-blue"] button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+:root[data-theme="cream-blue"] button.core-action:active:not(:disabled){filter:brightness(.86)}
+:root[data-theme="cream-blue"] .theme-dot{border-color:var(--ink)}
+@media(prefers-color-scheme:dark){:root[data-theme="cream-blue"]{--bg:#18394D;--panel:#28546E;--ink:#D4EDFA;--muted:#D4EDFA;--accent:#A6D8F2;--line:#68BCE8;--primary-text:#18394D;--field:#346B89;--core:#174C70;--core-text:#FFFFFF;--danger:#FFD1D1}:root[data-theme="cream-blue"] button.core-action{border:2px solid #A6D8F2}}
