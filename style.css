@@ -20,3 +20,5 @@
 @media(prefers-color-scheme:dark){:root{--danger:#fda4af}}
 #boot{height:4px;max-width:650px;margin:0 auto;overflow:hidden;background:var(--line);border-radius:4px}#boot::before{content:"";display:block;width:35%;height:100%;background:var(--accent);border-radius:4px;animation:bootmove .65s ease-in-out infinite alternate}#boot[hidden]{display:none}@keyframes bootmove{from{transform:translateX(0);opacity:.55}to{transform:translateX(185%);opacity:1}}@media(prefers-reduced-motion:reduce){#boot::before{animation:none;width:100%}}
 .theme-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.theme-grid button{display:flex;align-items:center;gap:8px;text-align:left;margin:0}.theme-grid button[aria-pressed=true]{outline:2px solid var(--accent);outline-offset:1px;font-weight:bold}.theme-dot{width:18px;height:18px;border-radius:50%;border:1px solid #888;flex:none}
+/* V0.5.1: consistent brand loading indicator */
+#boot{width:100px;background:#dce9e6}#boot::before{background:#146c62;animation-duration:1s}
