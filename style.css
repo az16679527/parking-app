@@ -35,4 +35,5 @@
 :root[data-theme="cream-blue"] button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 :root[data-theme="cream-blue"] button.core-action:active:not(:disabled){filter:brightness(.86)}
 :root[data-theme="cream-blue"] .theme-dot{border-color:var(--ink)}
-@media(prefers-color-scheme:dark){:root[data-theme="cream-blue"]{--bg:#18394D;--panel:#28546E;--ink:#D4EDFA;--muted:#D4EDFA;--accent:#A6D8F2;--line:#68BCE8;--primary-text:#18394D;--field:#346B89;--core:#174C70;--core-text:#FFFFFF;--danger:#FFD1D1}:root[data-theme="cream-blue"] button.core-action{border:2px solid #A6D8F2}}
+/* V0.5.3: cream blue always uses light controls and palette. */
+:root[data-theme="cream-blue"]{color-scheme:light}
